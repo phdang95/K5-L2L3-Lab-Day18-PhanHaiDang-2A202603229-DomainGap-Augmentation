@@ -1,0 +1,88 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Thêm augmentation nâng cao: offline FDA chuyển phong cách màu synth sang thật, dán thêm person và bật mosaic 0.5 để kéo AP50 lớp person.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_v": 0.3,
+      "mosaic": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "synth",
+      "style": "fda",
+      "paste_person": 2
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 200
+  },
+  "device": "0",
+  "train_seconds": 58,
+  "labels": "0a0d259ae893",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 37,
+        "tp": 8,
+        "fp": 5,
+        "ap50": 44.7,
+        "recall": 21.6,
+        "precision": 61.5
+      },
+      "car": {
+        "support": 109,
+        "tp": 61,
+        "fp": 16,
+        "ap50": 65.8,
+        "recall": 56.0,
+        "precision": 79.2
+      },
+      "all": {
+        "support": 146,
+        "tp": 69,
+        "fp": 21,
+        "ap50": 55.2,
+        "recall": 47.3,
+        "precision": 76.7
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 2,
+        "ap50": 99.5,
+        "recall": 92.3,
+        "precision": 92.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 2,
+        "ap50": 99.8,
+        "recall": 95.8,
+        "precision": 95.8
+      }
+    }
+  }
+}
