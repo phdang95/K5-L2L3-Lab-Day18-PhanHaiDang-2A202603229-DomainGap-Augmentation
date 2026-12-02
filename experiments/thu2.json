@@ -1,0 +1,12 @@
+{
+  "note": "Giảm lượng ảnh mô phỏng từ 200 xuống 100 để kiểm tra tỉ lệ trộn ít synth hơn có giảm nhiễu domain gap không.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

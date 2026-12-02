@@ -1,0 +1,21 @@
+{
+  "note": "Thêm augmentation nâng cao: offline FDA chuyển phong cách màu synth sang thật, dán thêm person và bật mosaic 0.5 để kéo AP50 lớp person.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_v": 0.3,
+    "mosaic": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda",
+    "paste_person": 2
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

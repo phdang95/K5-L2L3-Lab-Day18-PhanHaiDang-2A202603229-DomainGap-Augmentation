@@ -1,0 +1,22 @@
+{
+  "note": "Kết hợp dữ liệu trộn với lặp ảnh thật real=4, tăng imgsz=640, iterations=800 và mở khóa toàn bộ backbone (freeze=0) để tối đa hóa AP50 trên ảnh thật.",
+  "real": 4,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_v": 0.3,
+    "mosaic": 0.7,
+    "scale": 0.3
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_person": 2,
+    "brightness": 0.15
+  },
+  "iterations": 800,
+  "imgsz": 640,
+  "freeze": 0
+}

@@ -1,0 +1,15 @@
+{
+  "note": "Giữ lượng trộn như thu1 và thêm augmentation đơn giản (lật ngang fliplr, biến thiên độ sáng hsv_v) để tăng đa dạng góc nhìn và ánh sáng.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_v": 0.3
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
